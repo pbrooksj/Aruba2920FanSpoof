@@ -9,8 +9,8 @@
 	(paper "A5")
 	(title_block
 		(title "Aruba 2920 Fan Spoof")
-		(date "2026-12-17")
-		(rev "1.0.0")
+		(date "DO NOT MANUFACTURE")
+		(rev "1.1 WIP!")
 		(company "Author: Ptolemy Brooks-Johnson")
 		(comment 1 "Licensed under CERN-OHL-S")
 		(comment 2 "Full Project: github.com/pbrooksj/Aruba2920FanSpoof")
@@ -8315,7 +8315,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "Aruba2920FanSpoof\nRev ${REVISION}"
+	(gr_text "Aruba2920FanSpoof\nRev ${REVISION}\n${ISSUE_DATE}"
 		(at 15.25 37 0)
 		(layer "B.SilkS")
 		(uuid "1aa9227f-9ed5-40b7-9990-d55f6218fb3f")
