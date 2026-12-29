@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Aruba 2920 Fan Spoof")
-		(date "2026-12-17")
-		(rev "1.0.0")
+		(date "2026-12-29")
+		(rev "1.0.1")
 		(company "Author: Ptolemy Brooks-Johnson")
 		(comment 1 "Licensed under CERN-OHL-S")
 		(comment 2 "Full Project: github.com/pbrooksj/Aruba2920FanSpoof")
@@ -5861,7 +5861,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "1u"
 			(at 176.53 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5905,7 +5905,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 172.72 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5916,7 +5916,7 @@
 				)
 			)
 		)
-		(property "OrderCode" "2456110"
+		(property "OrderCode" "CA10979"
 			(at 172.72 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5927,7 +5927,18 @@
 				)
 			)
 		)
-		(property "Supplier" "Farnell"
+		(property "Supplier" "CPC"
+			(at 172.72 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB105"
 			(at 172.72 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6332,7 +6343,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 36.83 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6355,6 +6366,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 36.83 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K500CT"
 			(at 36.83 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7128,7 +7150,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 252.73 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -7151,6 +7173,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 252.73 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1001FTL"
 			(at 252.73 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -7243,7 +7276,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 257.81 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7266,6 +7299,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 257.81 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1003FTL"
 			(at 257.81 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7314,7 +7358,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "100n"
 			(at 201.93 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7358,7 +7402,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 198.12 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -7369,7 +7413,7 @@
 				)
 			)
 		)
-		(property "OrderCode" "3581375"
+		(property "OrderCode" "2496834"
 			(at 198.12 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -7381,6 +7425,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 198.12 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K500CT"
 			(at 198.12 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -7551,7 +7606,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 127 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7574,6 +7629,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1003FTL"
 			(at 127 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7666,7 +7732,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 257.81 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7689,6 +7755,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 257.81 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1003FTL"
 			(at 257.81 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8094,7 +8171,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 257.81 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8117,6 +8194,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 257.81 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1003FTL"
 			(at 257.81 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8296,7 +8384,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MCCFB0603TFF/250"
 			(at 45.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -8307,7 +8395,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 45.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -8801,7 +8889,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 69.85 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -8824,6 +8912,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 69.85 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K500CT"
 			(at 69.85 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9174,7 +9273,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Taiyo Yuden"
 			(at 81.28 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9197,6 +9296,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 81.28 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MSASL168SB5475MTNA01"
 			(at 81.28 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9289,7 +9399,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 86.36 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9312,6 +9422,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 86.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1002FTL"
 			(at 86.36 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9491,7 +9612,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0ZCM0010FF2G"
 			(at 165.1 26.67 90)
 			(hide yes)
 			(show_name no)
@@ -9502,7 +9623,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Bel Fuse"
 			(at 165.1 26.67 90)
 			(hide yes)
 			(show_name no)
@@ -9604,7 +9725,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 252.73 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -9627,6 +9748,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 252.73 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1001FTL"
 			(at 252.73 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -9719,7 +9851,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 110.49 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9742,6 +9874,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 110.49 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1003FTL"
 			(at 110.49 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10269,7 +10412,7 @@
 				)
 			)
 		)
-		(property "Value" "AZ1117CH-3.3TRG1"
+		(property "Value" "UA78M33CDCYR"
 			(at 185.42 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10291,7 +10434,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AZ1117C.pdf"
+		(property "Datasheet" ""
 			(at 185.42 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10302,7 +10445,7 @@
 				)
 			)
 		)
-		(property "Description" "1A Fixed 3.3V LDO Linear Regulator, 15V Max Input, SOT-223"
+		(property "Description" ""
 			(at 185.42 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10313,7 +10456,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "Texas Instruments"
 			(at 185.42 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10324,7 +10467,7 @@
 				)
 			)
 		)
-		(property "MPN" "AZ1117CH-3.3TRG1"
+		(property "MPN" "UA78M33CDCYR"
 			(at 185.42 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10335,7 +10478,7 @@
 				)
 			)
 		)
-		(property "OrderCode" "3483073"
+		(property "OrderCode" "SC16410"
 			(at 185.42 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10346,7 +10489,7 @@
 				)
 			)
 		)
-		(property "Supplier" "Farnell"
+		(property "Supplier" "CPC"
 			(at 185.42 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10677,7 +10820,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 30.48 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10700,6 +10843,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 30.48 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1003FTL"
 			(at 30.48 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10790,7 +10944,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "MULTICOMP PRO"
 			(at 252.73 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -10813,6 +10967,17 @@
 			)
 		)
 		(property "Supplier" "Farnell"
+			(at 252.73 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCWR06X1001FTL"
 			(at 252.73 34.29 90)
 			(hide yes)
 			(show_name no)
