@@ -24,8 +24,9 @@ The STM32G031K8 was selected primarily due to its number of available timers and
 
 | Tag      | Status                                                            |
 | -------- | ----------------------------------------------------------------- |
-| hw/1.1.0 | Awaiting testing of 1.0.0 for further changes before finalising.  |
-| hw/1.0.0 | Manufactured, awaiting delivery. A few known issues with the BOM. |
+| hw/1.1.0 | Awaiting testing of 1.0.1 for further changes before finalising.  |
+| hw/1.0.1 | Improved LDO and capacitor choice. Awaiting parts for assembly.  |
+| hw/1.0.0 | Manufactured, but not assembled due to issues with the chosen parts. |
 
 ## Reverse Engineering
 
